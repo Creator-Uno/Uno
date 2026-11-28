@@ -1,0 +1,5 @@
+{
+  "_help": "Add each confirmed order to orders as {\"delivery\":\"YYYY-MM-DD\",\"type\":\"Reel\"} (type is Reel, Ad or Launch). Add days off to closed, for example \"2026-12-25\". Save the file and the calendar updates for everyone.",
+  "orders": [],
+  "closed": []
+}
